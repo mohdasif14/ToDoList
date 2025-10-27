@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 25px;
+  background: linear-gradient(135deg, #4a90e2, #56c596);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+input {
+  border-radius: 12px;
+  height: 45px;
+  padding: 0 15px;
+  border: 2px solid #ddd;
+  outline: none;
+  font-size: 16px;
+  flex: 1;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.4);
+}
+
+button {
+  border-radius: 12px;
+  height: 45px;
+  padding: 0 20px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4a90e2, #56c596);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #3b7dc2, #3fa67f);
+}
+
+form{
+  text-align: center;
+}
+
+#taskContainer {
+  margin-top: 25px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+#taskList {
+  list-style-type: none;
+  padding: 0;
+}
+
+.task {
+  border-radius: 12px;
+  padding: 15px 20px;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.task:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  gap: 12px;
+}
+
+.task-content > input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.task button {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.task button:hover {
+  background: #e63e3e;
+  transform: scale(1.05);
+}
+
+.task.completed label {
+  text-decoration: line-through;
+  color: #888;
+  opacity: 0.8;
+}
